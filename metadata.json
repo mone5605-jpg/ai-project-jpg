@@ -1,0 +1,5 @@
+{
+  "name": "Copy of 영화 개봉 시기 분석 랩",
+  "description": "역대 박스오피스 트렌드를 기반으로 영화 개봉 시기의 적합성을 분석합니다.",
+  "requestFramePermissions": []
+}
